@@ -1,0 +1,150 @@
+[
+  {
+    "id": 1,
+    "chapter": "5",
+    "topic": "Basics",
+    "question": "What is the main difference between the structured paradigm and the object-oriented (OO) paradigm?",
+    "answer": "Structured paradigm separates data and functions (behavior).\nObject-oriented paradigm combines data and functions into objects."
+  },
+  {
+    "id": 2,
+    "chapter": "5",
+    "topic": "Use-Case Driven",
+    "question": "What does it mean when an OO approach is 'use-case driven'?",
+    "answer": "Use cases are the main tools used to define system behavior.\nEach use case describes how a user interacts with the system to achieve a goal (e.g., place order, make reservation)."
+  },
+  {
+    "id": 3,
+    "chapter": "5",
+    "topic": "Architectural Views",
+    "question": "Name the three main architectural views in an object-oriented system.",
+    "answer": "1) Functional (external) view – describes what the system does from the user perspective.\n2) Structural (static) view – classes, attributes, methods, and relationships.\n3) Behavioral (dynamic) view – messages between objects and state changes."
+  },
+  {
+    "id": 4,
+    "chapter": "5",
+    "topic": "Iterative",
+    "question": "What does 'iterative and incremental' development mean in OO analysis and design?",
+    "answer": "The system is built in small pieces (increments).\nEach iteration refines and tests functional, structural, and behavioral views.\nUnderstanding of requirements improves step by step."
+  },
+  {
+    "id": 5,
+    "chapter": "5",
+    "topic": "Benefits",
+    "question": "Give two technical benefits of the object-oriented paradigm.",
+    "answer": "1) Increased reusability through classes, inheritance, encapsulation, and modularity.\n2) Increased extensibility – features are easier to add by changing or extending classes."
+  },
+  {
+    "id": 6,
+    "chapter": "5",
+    "topic": "Quality & Finance",
+    "question": "How does OO help improve software quality and financial performance?",
+    "answer": "Quality: more user participation, better modeling, easier communication.\nFinancial: build systems better, faster, and cheaper (BFC) via reuse and modularity."
+  },
+  {
+    "id": 7,
+    "chapter": "5",
+    "topic": "Drawbacks",
+    "question": "List two drawbacks or challenges of using the object-oriented approach.",
+    "answer": "1) Requires more up-front effort in requirements analysis and design.\n2) Needs training, cultural change in the development team, and more testing.\nAlso: benefits are often long-term, not immediate."
+  },
+
+  {
+    "id": 8,
+    "chapter": "6",
+    "topic": "Definitions",
+    "question": "What is requirements elicitation?",
+    "answer": "It is the process of generating and gathering requirements (functional and nonfunctional) from stakeholders such as customers, users, and IT staff, to define what the system should do."
+  },
+  {
+    "id": 9,
+    "chapter": "6",
+    "topic": "Types of Requirements",
+    "question": "What is the difference between functional and nonfunctional requirements?",
+    "answer": "Functional requirements: what the system must do (e.g., search inventory, generate reports).\nNonfunctional requirements: how the system should behave, such as performance, security, usability, reliability."
+  },
+  {
+    "id": 10,
+    "chapter": "6",
+    "topic": "Nonfunctional Categories",
+    "question": "Name four categories of nonfunctional requirements.",
+    "answer": "1) Operational (environment, platform)\n2) Performance (speed, capacity, reliability)\n3) Security (who can access what and under which conditions)\n4) Cultural and political (laws, policies, organizational rules)"
+  },
+  {
+    "id": 11,
+    "chapter": "6",
+    "topic": "Requirements Definition",
+    "question": "What is the purpose of the requirements definition document?",
+    "answer": "It lists and organizes all functional and nonfunctional requirements.\nIt defines the scope of the system and guides later analysis and design work."
+  },
+  {
+    "id": 12,
+    "chapter": "6",
+    "topic": "Analysis Steps",
+    "question": "What are the three basic steps in requirements analysis (as-is/to-be)?",
+    "answer": "1) Understand the as-is system.\n2) Identify improvements.\n3) Develop requirements for the to-be system."
+  },
+  {
+    "id": 13,
+    "chapter": "6",
+    "topic": "Strategies",
+    "question": "Name at least four requirements analysis strategies.",
+    "answer": "Examples:\n- Problem analysis\n- Root cause analysis\n- Duration analysis\n- Activity-based costing\n- Informal benchmarking\n- Outcome analysis\n- Technology analysis\n- Activity elimination"
+  },
+  {
+    "id": 14,
+    "chapter": "6",
+    "topic": "Root Cause",
+    "question": "What is the main goal of root cause analysis?",
+    "answer": "To focus on problems instead of quick solutions and to find the true underlying causes of problems, not just the symptoms."
+  },
+  {
+    "id": 15,
+    "chapter": "6",
+    "topic": "Gathering Techniques",
+    "question": "List five common requirements-gathering techniques.",
+    "answer": "1) Interviews\n2) Joint Application Development (JAD)\n3) Questionnaires\n4) Document analysis\n5) Observation"
+  },
+  {
+    "id": 16,
+    "chapter": "6",
+    "topic": "Interviews",
+    "question": "What is the difference between closed-ended, open-ended, and probing interview questions?",
+    "answer": "Closed-ended: specific answers (numbers, yes/no).\nOpen-ended: allow detailed, free-form answers.\nProbing: follow-up questions to clarify or dig deeper into previous answers."
+  },
+  {
+    "id": 17,
+    "chapter": "6",
+    "topic": "JAD",
+    "question": "What is JAD (Joint Application Development)?",
+    "answer": "A structured group meeting where users, managers, and analysts work together, guided by a facilitator, to identify and agree on system requirements."
+  },
+  {
+    "id": 18,
+    "chapter": "6",
+    "topic": "Use Case Basics",
+    "question": "In essential use-case modeling, what are actors and use cases?",
+    "answer": "Actors: external people or systems that interact with the system (e.g., Student, Doctor, Bank).\nUse cases: sequences of actions that provide value to an actor (e.g., Enroll in Course, Make Appointment)."
+  },
+  {
+    "id": 19,
+    "chapter": "6",
+    "topic": "CRC Cards",
+    "question": "What are the three parts of a CRC (Class-Responsibility-Collaborator) card?",
+    "answer": "1) Class: the concept or thing (e.g., Student, Seminar).\n2) Responsibilities: what the class knows or does.\n3) Collaborators: other classes it interacts with to fulfill responsibilities."
+  },
+  {
+    "id": 20,
+    "chapter": "6",
+    "topic": "Business Rules",
+    "question": "What is a business rule and why is it important?",
+    "answer": "A business rule defines or constrains some aspect of the business (e.g., grading rules, who can update marks).\nIt ensures that the system respects policies, laws, and organizational rules."
+  },
+  {
+    "id": 21,
+    "chapter": "6",
+    "topic": "Change Cases",
+    "question": "What is a change case?",
+    "answer": "A description of a possible future change to system requirements, including how likely it is and what impact it could have."
+  }
+]

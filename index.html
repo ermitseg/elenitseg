@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>System Analysis & Design Flashcards</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f4f4;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .app-container {
+      background: #ffffff;
+      max-width: 500px;
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+      padding: 20px 22px 24px;
+    }
+
+    .app-header {
+      margin-bottom: 16px;
+    }
+
+    .app-header h1 {
+      font-size: 20px;
+      margin-bottom: 6px;
+      text-align: center;
+    }
+
+    .app-header p {
+      font-size: 13px;
+      color: #666;
+      text-align: center;
+    }
+
+    .controls-top {
+      display: flex;
+      gap: 10px;
+      margin: 14px 0 10px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    select, button {
+      border-radius: 999px;
+      border: 1px solid #ccc;
+      padding: 6px 12px;
+      font-size: 13px;
+      background: #fff;
+      cursor: pointer;
+    }
+
+    select:focus, button:focus {
+      outline: none;
+      border-color: #0077ff;
+    }
+
+    button.primary {
+      background: #0077ff;
+      color: #fff;
+      border-color: #0077ff;
+    }
+
+    .card {
+      background: #fafafa;
+      border-radius: 12px;
+      border: 1px solid #e1e1e1;
+      padding: 20px 16px;
+      margin: 10px 0 12px;
+      min-height: 150px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      position: relative;
+    }
+
+    .chip {
+      position: absolute;
+      top: 10px;
+      right: 12px;
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #0077ff10;
+      color: #0077ff;
+      border: 1px solid #0077ff30;
+    }
+
+    .card-label {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #999;
+      margin-bottom: 8px;
+    }
+
+    .card-content {
+      font-size: 15px;
+      line-height: 1.5;
+      color: #222;
+      white-space: pre-line;
+    }
+
+    .card-footer {
+      margin-top: 16px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .card-footer button {
+      font-size: 13px;
+    }
+
+    .controls-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 6px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .controls-bottom-left {
+      display: flex;
+      gap: 8px;
+    }
+
+    .index-info {
+      font-size: 12px;
+      color: #666;
+    }
+
+    .status {
+      margin-top: 8px;
+      font-size: 11px;
+      color: #999;
+      text-align: center;
+      min-height: 14px;
+    }
+
+    @media (max-width: 480px) {
+      .app-container {
+        padding: 16px 14px 20px;
+      }
+      .card {
+        padding: 16px 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-container">
+    <div class="app-header">
+      <h1>Flashcards – System Analysis & Design</h1>
+      <p>Chapters 5 & 6 • Tap to flip, use Next / Prev to practice.</p>
+    </div>
+
+    <div class="controls-top">
+      <select id="chapterFilter">
+        <option value="all">All Chapters</option>
+        <option value="5">Chapter 5 – OO Paradigm</option>
+        <option value="6">Chapter 6 – Requirements</option>
+      </select>
+
+      <button id="shuffleBtn">Shuffle</button>
+    </div>
+
+    <div class="card" id="flashcard">
+      <span class="chip" id="chipText"></span>
+      <div class="card-label" id="cardLabel">Question</div>
+      <div class="card-content" id="cardContent">Loading cards...</div>
+      <div class="card-footer">
+        <button class="primary" id="flipBtn">Show Answer</button>
+      </div>
+    </div>
+
+    <div class="controls-bottom">
+      <div class="controls-bottom-left">
+        <button id="prevBtn">&larr; Previous</button>
+        <button id="nextBtn">Next &rarr;</button>
+      </div>
+      <div class="index-info" id="indexInfo">0 / 0</div>
+    </div>
+
+    <div class="status" id="statusText"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
